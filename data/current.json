@@ -78,7 +78,7 @@
       "category": "住屋"
     },
     {
-      "id": "fixed-income-2026-11",
+      "id": "fixed-income-2026-12",
       "type": "income",
       "name": "定期利息（每月平均）",
       "amount": 9435.994797490206,
@@ -352,6 +352,6 @@
     "remainingToTarget": 270000,
     "estimatedAssets": 4270000
   },
-  "syncedAt": "2026-11-30T10:07:03.788Z",
-  "month": "2026-11"
+  "syncedAt": "2026-11-30T23:22:49.118Z",
+  "month": "2026-12"
 }
