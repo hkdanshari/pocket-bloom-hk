@@ -2067,7 +2067,7 @@
         "id": "fixed-income-2026-12",
         "type": "income",
         "name": "定期利息（每月平均）",
-        "amount": 9468.934527572625,
+        "amount": 9666.338996437093,
         "category": "定期收入"
       }
     ],
@@ -2104,12 +2104,12 @@
       },
       {
         "id": "deposit-7",
-        "bank": "HSBC",
-        "principal": 500000,
-        "interest": 3552.74,
-        "rate": "2.85%",
-        "startDate": "2026-09-15",
-        "maturityDate": "2026-12-15",
+        "bank": "Citic",
+        "principal": 503552.74,
+        "interest": 4097.4,
+        "rate": "3.30%",
+        "startDate": "2026-12-16",
+        "maturityDate": "2027-03-16",
         "status": "active"
       },
       {
@@ -2183,7 +2183,7 @@
         "status": "investment"
       }
     ],
-    "fixedMonthlyIncome": 9468.934527572625,
+    "fixedMonthlyIncome": 9666.338996437093,
     "familyTransfers": [
       {
         "id": "family-0",
@@ -2338,7 +2338,7 @@
       "remainingToTarget": 270000,
       "estimatedAssets": 4270000
     },
-    "syncedAt": "2026-12-16T09:50:52.443Z",
+    "syncedAt": "2026-12-16T19:43:54.629Z",
     "month": "2026-12"
   }
 }
